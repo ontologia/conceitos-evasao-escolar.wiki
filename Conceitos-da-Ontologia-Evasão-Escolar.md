@@ -1,5 +1,7 @@
 # Aqui são apresentadas as definições dos conceitos da Ontologia Evasão Escolar
 
+![](https://github.com/ontologia/conceitos-evasao-escolar/blob/master/ontologia.png)
+
 | Conceito | Descrição | Referência |
 | ------ | ------ | ------ |
 | Universidade | Instituição de educação superior que deve oferecer, obrigatoriamente, atividades de ensino, de pesquisa e de extensão em várias áreas do saber. | Glossário Censo 2013 |
