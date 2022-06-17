@@ -1,6 +1,6 @@
 # Aqui são apresentadas as definições dos conceitos da Ontologia Evasão Escolar
 
-![](https://github.com/ontologia/conceitos-evasao-escolar/blob/master/ontologia.png)
+![](https://github.com/ontologia/conceitos-evasao-escolar/blob/master/ontologia_v2.png)
 
 | Conceito | Descrição | Referência |
 | ------ | ------ | ------ |
