@@ -14,7 +14,7 @@
 | Área de Conhecimento |  A classificação das Áreas do Conhecimento tem finalidade eminentemente prática, objetivando proporcionar às Instituições de ensino, pesquisa e inovação uma maneira ágil e funcional de sistematizar e prestar informações concernentes a projetos de pesquisa e recursos humanos aos órgãos gestores da área de ciência e tecnologia. | Capes |
 | Grande Área de Conhecimento | Aglomeração de diversas áreas do conhecimento, em virtude da afinidade de seus objetos, métodos cognitivos e recursos instrumentais refletindo contextos sociopolíticos específicos. | Capes |
 | Matrícula | A matrícula é o ato formal que vincula o educando à unidade de ensino, conferindo-lhe a condição de educando | Regimento Escolar Sedu/ES |
-| Turma | dasdsadsad | asd |
+| Turma | Grupo de alunos que estudam na mesma classe| asd |
 | Turno | dasdsadsad | asd |
 | Diário| O Diário de Classe é um documento de escrituração escolar coletivo, no qual devem ser registradas, sistematicamente, as atividades desenvolvidas com a turma, o resultado do desempenho e a frequência dos estudantes | Espaço pedagógico da secretaria de estado de educação do DF |
 | Componente Curricular | dasdsadsad | asd|
